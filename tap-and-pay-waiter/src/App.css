@@ -1,0 +1,345 @@
+.kPage {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #0b0d12;
+  color: #fff;
+  padding: 24px;
+}
+
+.kLoginCard {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  padding: 18px;
+  backdrop-filter: blur(12px);
+}
+
+.kTitleRow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.kLogo {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.kH1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.kSub {
+  opacity: 0.75;
+  font-size: 12px;
+}
+
+.kForm {
+  display: grid;
+  gap: 8px;
+}
+
+.kLabel {
+  font-size: 12px;
+  opacity: 0.8;
+  margin-top: 6px;
+}
+
+.kInput {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.25);
+  color: #fff;
+  outline: none;
+}
+
+.kBtn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.10);
+  color: #fff;
+  cursor: pointer;
+}
+
+.kBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.kError {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(255, 0, 0, 0.12);
+  border: 1px solid rgba(255, 0, 0, 0.25);
+  color: #ffb3b3;
+  white-space: pre-wrap;
+}
+
+.kHint {
+  margin-top: 12px;
+  opacity: 0.7;
+  font-size: 12px;
+}
+
+/* ===== board ===== */
+
+.kBoardPage {
+  min-height: 100vh;
+  background: #0b0d12;
+  color: #fff;
+  padding: 18px;
+}
+
+.kTopbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.kBrand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.kBrandTitle {
+  font-weight: 800;
+}
+
+.kBrandSub {
+  opacity: 0.75;
+  font-size: 12px;
+}
+
+.kTopActions {
+  display: flex;
+  gap: 10px;
+}
+
+.kPill {
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  cursor: pointer;
+}
+
+.kToast {
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(255, 0, 0, 0.12);
+  border: 1px solid rgba(255, 0, 0, 0.25);
+  color: #ffb3b3;
+}
+
+.kCols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+@media (max-width: 900px) {
+  .kCols {
+    grid-template-columns: 1fr;
+  }
+}
+
+.kCol {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.kColHead {
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.kColTitle {
+  font-weight: 900;
+}
+
+.kColMeta {
+  opacity: 0.75;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.kBadge {
+  min-width: 34px;
+  height: 28px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.kList {
+  padding: 14px;
+  display: grid;
+  gap: 10px;
+}
+
+.kEmpty {
+  opacity: 0.7;
+  font-size: 13px;
+  padding: 10px;
+}
+
+.kCard {
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.kCardTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.kCardTitle {
+  font-weight: 900;
+}
+
+.kCardMeta {
+  opacity: 0.75;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.kStatus {
+  font-size: 11px;
+  opacity: 0.9;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  height: fit-content;
+}
+
+.kCardActions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.kBtnSmall {
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  cursor: pointer;
+}
+
+.kBtnPrimary {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* ===== modal ===== */
+
+.kModalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: grid;
+  place-items: center;
+  padding: 18px;
+}
+
+.kModal {
+  width: min(720px, 96vw);
+  background: rgba(15, 18, 26, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.kModalHead {
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.kModalTitle {
+  font-weight: 900;
+}
+
+.kModalMeta {
+  opacity: 0.75;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.kModalBody {
+  padding: 14px;
+  display: grid;
+  gap: 10px;
+}
+
+.kLine {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.20);
+}
+
+.kLineName {
+  font-weight: 700;
+}
+
+.kLineSub {
+  opacity: 0.75;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.kLineRight {
+  font-weight: 800;
+}
+
+.kModalFooter {
+  padding: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.kNote {
+  opacity: 0.7;
+  font-size: 12px;
+}

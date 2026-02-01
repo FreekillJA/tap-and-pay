@@ -1,0 +1,135 @@
+.aPage {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #0b0b0c;
+  color: #fff;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+.aLoginCard {
+  width: min(520px, 100%);
+  background: #141416;
+  border: 1px solid #232328;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.aTitleRow { display: flex; gap: 12px; align-items: center; margin-bottom: 14px; }
+.aLogo {
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  display: grid; place-items: center;
+  background: #1f1f26;
+  font-weight: 800;
+}
+.aH1 { margin: 0; font-size: 22px; }
+.aSub { opacity: .7; font-size: 13px; }
+
+.aForm { display: grid; gap: 10px; margin-top: 12px; }
+.aLabel { font-size: 12px; opacity: .75; }
+.aInput {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #2b2b35;
+  background: #0f0f12;
+  color: #fff;
+}
+.aBtn {
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 0;
+  background: #2f6dff;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+.aBtn:disabled { opacity: .6; cursor: not-allowed; }
+.aError { margin-top: 8px; background: #2a1212; border: 1px solid #5a2222; padding: 10px; border-radius: 12px; }
+.aHint { margin-top: 12px; opacity: .75; font-size: 12px; }
+
+.aBoardPage { min-height: 100vh; background: #0b0b0c; color: #fff; padding: 16px; }
+.aTopbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 14px; border-radius: 14px;
+  background: #141416; border: 1px solid #232328;
+}
+.aBrand { display: flex; gap: 12px; align-items: center; }
+.aBrandTitle { font-weight: 800; }
+.aBrandSub { opacity: .75; font-size: 12px; }
+.aTopActions { display: flex; gap: 10px; }
+.aPill {
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid #2b2b35;
+  background: #0f0f12;
+  color: #fff;
+  cursor: pointer;
+}
+
+.aToast { margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: #2a1212; border: 1px solid #5a2222; }
+
+.aGrid {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 12px;
+}
+
+.aCard {
+  background: #141416;
+  border: 1px solid #232328;
+  border-radius: 16px;
+  padding: 12px;
+}
+.aCardTop { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+.aCardTitle { font-weight: 800; }
+.aCardMeta { opacity: .75; font-size: 12px; margin-top: 4px; }
+.aChip { padding: 6px 10px; border-radius: 999px; background: #1f1f26; border: 1px solid #2b2b35; font-size: 12px; }
+
+.aCardBottom { margin-top: 10px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.aCardSum { font-weight: 800; opacity: .9; }
+.aCardActions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.aBtnSmall {
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid #2b2b35;
+  background: #0f0f12;
+  color: #fff;
+  cursor: pointer;
+}
+.aBtnSmall:disabled { opacity: .55; cursor: not-allowed; }
+.aBtnPrimary { background: #2f6dff; border-color: #2f6dff; }
+
+.aEmpty { opacity: .75; padding: 12px; }
+
+.aModalOverlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.55);
+  display: grid; place-items: center;
+  padding: 18px;
+}
+.aModal {
+  width: min(720px, 100%);
+  background: #141416;
+  border: 1px solid #232328;
+  border-radius: 16px;
+  padding: 14px;
+}
+.aModalHead { display: flex; justify-content: space-between; align-items: center; }
+.aModalTitle { font-weight: 900; }
+.aModalMeta { opacity: .75; font-size: 12px; margin-top: 4px; }
+
+.aModalBody { margin-top: 12px; display: grid; gap: 10px; }
+.aLine { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; padding: 10px; border: 1px solid #232328; border-radius: 14px; background: #0f0f12; }
+.aLineName { font-weight: 800; }
+.aLineDesc { opacity: .7; font-size: 12px; margin-top: 4px; }
+.aLineSub { opacity: .75; font-size: 12px; margin-top: 6px; }
+.aLineRight { font-weight: 800; }
+
+.aModalFooter { margin-top: 12px; }
+.aActionsRow { display: flex; gap: 10px; flex-wrap: wrap; }
+.aNote { margin-top: 10px; opacity: .75; font-size: 12px; }

@@ -1,0 +1,31 @@
+:root {
+  /* palette */
+  --bg: #f5f6fb;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --muted2: #94a3b8;
+  --border: rgba(15, 23, 42, 0.08);
+
+  /* accent (как на макете) */
+  --accent: #ff6a3d;
+  --accent-2: #ff7d57;
+  --accent-soft: rgba(255, 106, 61, 0.14);
+
+  /* status */
+  --green: #16a34a;
+  --red: #ef4444;
+
+  /* radius + shadow */
+  --r-lg: 18px;
+  --r-md: 14px;
+  --r-sm: 12px;
+
+  --shadow-sm: 0 6px 14px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 14px 30px rgba(15, 23, 42, 0.12);
+
+  /* spacing */
+  --container: 420px;
+}
+
+
